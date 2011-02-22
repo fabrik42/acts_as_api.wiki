@@ -1,0 +1,1 @@
+Welcome to the acts_as_api wiki!
