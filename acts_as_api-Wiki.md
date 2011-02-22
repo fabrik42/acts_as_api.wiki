@@ -5,11 +5,13 @@
 
       acts_as_api
 
-      User.api_accessible :include_tasks do |t| 
+      User.api_accessible :tasks_included do |t| 
         t.add :tasks
       end
 
     end
+
+_Note_: If the model tasks has also an api template :tasks_included, this will automatically be taken for rendering!
 
 ## Calling a method of the model
 
