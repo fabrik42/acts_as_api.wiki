@@ -1,15 +1,15 @@
 # Advanced examples for api templates
 
 ## Including a child association
-  class User < ActiveRecord::Base
+    class User < ActiveRecord::Base
 
-    acts_as_api
+      acts_as_api
 
-    User.api_accessible :include_tasks do |t| 
-      t.add :tasks
+      User.api_accessible :include_tasks do |t| 
+        t.add :tasks
+      end
+
     end
-
-  end
 
 ## Calling a method of the model
 
