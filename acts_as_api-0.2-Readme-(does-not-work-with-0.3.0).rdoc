@@ -1,4 +1,4 @@
-= acts_as_api
+= OLD acts_as_api 0.2 Readme (does not work with 0.3.0)
 
 * http://github.com/fabrik42/acts_as_api
 
