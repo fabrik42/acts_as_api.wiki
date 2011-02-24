@@ -2,13 +2,13 @@
 
 ## Some resources to get you started:
 
-An introduction to acts_as_api [[http://fabrik42.github.com/acts_as_api/]]
+(An introduction to acts_as_api)[http://fabrik42.github.com/acts_as_api/]
 
-[[advanced_examples]]
+[Advanced examples for creating api templates][advanced_examples]
 
 
 ***
 
 ### In case you're using a deprecated version of acts_as_api (> 0.3.0)
 
-[[legacy_acts_as_api_0.2_readme]]
+[Deprecated Readme for v 0.2.0][legacy_acts_as_api_0.2_readme]
