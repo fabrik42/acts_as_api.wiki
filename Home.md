@@ -2,7 +2,7 @@
 
 ## Some resources to get you started:
 
-(An introduction to acts_as_api)[http://fabrik42.github.com/acts_as_api/]
+[An introduction to acts_as_api](http://fabrik42.github.com/acts_as_api/)
 
 [Advanced examples for creating api templates][advanced_examples]
 
