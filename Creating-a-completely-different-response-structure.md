@@ -26,9 +26,11 @@ Creates a response like:
 
 ```js
 {
-  "sub_hash": {
-    "foo": "bar",
-    "hello": "world"
+  "user": {
+    "sub_hash": {
+      "foo": "bar",
+      "hello": "world"
+    }
   }
 }
 ```
@@ -53,9 +55,11 @@ Would return something like this:
 
 ```js
 {
-  "sub_nodes": {
-    "foo": {
-      "bar": "Skywalker"
+  "user": {
+    "sub_nodes": {
+      "foo": {
+        "bar": "Skywalker"
+      }
     }
   }
 }
