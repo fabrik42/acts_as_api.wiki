@@ -4,7 +4,21 @@
 
 [An introduction to acts_as_api](http://fabrik42.github.com/acts_as_api/)
 
-[[Advanced examples for API templates]]
+## Advanced examples for API templates
+
+[[Including a child association]]
+
+[[Calling a method of the model]]
+
+[[Renaming an attribute]]
+
+[[Extending an existing api template]]
+
+[[Calling a lambda in the api template]]
+
+[[Calling a scope of a sub resource]]
+
+[[Creating a completely different response structure]]
 
 
 ***
