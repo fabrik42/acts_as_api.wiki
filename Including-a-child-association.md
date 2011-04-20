@@ -5,6 +5,8 @@ You can easily include associations of your model in an api template:
 ```ruby
 class User < ActiveRecord::Base
 
+  has_many :tasks
+
   acts_as_api
 
   api_accessible :user_with_tasks do |t| 
@@ -22,6 +24,8 @@ In this example you would need:
 
 ```ruby
 class Task < ActiveRecord::Base
+
+  belongs_to :user
 
   acts_as_api
 
@@ -42,6 +46,8 @@ In case you want to pass another template for the association, you just have to 
 ```ruby
 class User < ActiveRecord::Base
 
+  has_many :tasks
+
   acts_as_api
 
   api_accessible :user_with_tasks do |t| 
@@ -51,10 +57,12 @@ class User < ActiveRecord::Base
 end
 ```
 
-Which would render the following template:
+Which would render the following template for every single task of the user:
 
 ```ruby
 class Task < ActiveRecord::Base
+
+  belongs_to :user
 
   acts_as_api
 
