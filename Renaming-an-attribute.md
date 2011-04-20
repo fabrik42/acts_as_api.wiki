@@ -13,7 +13,7 @@ class User < ActiveRecord::Base
 end
 ```
 
-```json
+```javascript
 {
   "user": {
     "first_name": "Luke",
