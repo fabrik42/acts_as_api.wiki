@@ -13,7 +13,7 @@ class User < ActiveRecord::Base
 end
 ```
 
-```javascript
+```duel
 {
   "user": {
     "first_name": "Luke",
