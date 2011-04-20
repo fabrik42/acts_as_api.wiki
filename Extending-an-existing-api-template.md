@@ -40,6 +40,7 @@ class User < ActiveRecord::Base
     t.remove :last_name
   end
 
-end```
+end
+```
 
 Now responses with the template `age_and_first_name` will contain the attributes `first_name` and `age`.
