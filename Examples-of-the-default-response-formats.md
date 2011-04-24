@@ -52,7 +52,7 @@ Show, e.g. +/user/1.json+
     }
 }
 
-``
+```
 
 ## JSON-P Responses
 
