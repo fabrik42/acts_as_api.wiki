@@ -19,7 +19,58 @@ end
 
 Note: To learn how to generate this responses in your Controller have a look at [[http://fabrik42.github.com/acts_as_api/]] to get started.
 
+## JSON Responses
+
+Index, e.g. +/users.json+
+
+```json
+{
+    "users": [
+        {
+            "last_name": "Skywalker",
+            "first_name": "Luke"
+        },
+        {
+            "last_name": "Solo",
+            "first_name": "Han"
+        },
+        {
+            "last_name": "Leia",
+            "first_name": "Princess"
+        }
+    ]
+}
+```
+
+Show, e.g. +/user/1.json+
+
+## JSON-P Responses
+
+Index, e.g. +/users.json?callback=mycallback+
+
+Show, e.g. +/user/1.json?callback=mycallback+
+
 ## XML Responses
+
+Index, e.g. +/users.xml+
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<users type="array">
+  <user>
+    <first-name>Luke</first-name>
+    <last-name>Skywalker</last-name>
+  </user>
+  <user>
+    <first-name>Han</first-name>
+    <last-name>Solo</last-name>
+  </user>
+  <user>
+    <first-name>Princess</first-name>
+    <last-name>Leia</last-name>
+  </user>
+</users>
+``
 
 Show, e.g. +/user/1.xml+
 
