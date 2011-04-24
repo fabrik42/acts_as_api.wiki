@@ -44,9 +44,21 @@ Index, e.g. +/users.json+
 
 Show, e.g. +/user/1.json+
 
+```js
+{
+    "user": {
+        "last_name": "Skywalker",
+        "first_name": "Luke"
+    }
+}
+
+``
+
 ## JSON-P Responses
 
 Index, e.g. +/users.json?callback=mycallback+
+
+
 
 Show, e.g. +/user/1.json?callback=mycallback+
 
