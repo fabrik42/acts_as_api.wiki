@@ -21,9 +21,11 @@ Note: To learn how to generate this responses in your Controller have a look at 
 
 ## JSON Responses
 
+_Line breaks in responses are added for better readability_
+
 Index, e.g. +/users.json+
 
-```json
+```js
 {
     "users": [
         {
@@ -56,11 +58,35 @@ Show, e.g. +/user/1.json+
 
 ## JSON-P Responses
 
+_Line breaks in responses are added for better readability_
+
 Index, e.g. +/users.json?callback=mycallback+
 
-
+```js
+mycallback({
+    "users": [
+        {
+            "last_name": "Skywalker",
+            "first_name": "Luke"
+        },
+        {
+            "last_name": "Solo",
+            "first_name": "Han"
+        },
+        {
+            "last_name": "Leia",
+            "first_name": "Princess"
+        }
+    ]
+},
+200)
+```
 
 Show, e.g. +/user/1.json?callback=mycallback+
+
+```js
+mycallback({"user":{"last_name":"Skywalker","first_name":"Luke"}}, 200)
+```
 
 ## XML Responses
 
