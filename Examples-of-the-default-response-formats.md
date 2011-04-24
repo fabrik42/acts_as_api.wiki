@@ -42,6 +42,7 @@ Index, e.g. `/users.json`
         }
     ]
 }
+
 ```
 
 Show, e.g. `/user/1.json`
