@@ -7,7 +7,7 @@ The value of this options must be either a `Symbol` or a `lambda`/`Proc`. It get
 When a Symbol is passed, acts_as_api will try to call a method with the same name on the model instance.
 In case a Proc is passed, it will be called with the model instance passed as the first and only parameter.
 
-When using the `:if` option, the field will only be added if the passed condition returns a value that is *not* `nil` or `false`.
+When using the `:if` option, the field will only be added if the passed condition returns a value that is **not** `nil` or `false`.
 
 On the other side, when using the `:unless` option, the field will only be added if the passed condition returns a value that is `nil` or `false`.
 
