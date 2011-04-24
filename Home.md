@@ -22,6 +22,8 @@
 
 [[Calling a scope of a sub resource]]
 
+[[Conditional statements for adding a field to the api template]]
+
 [[Creating a completely different response structure]]
 
 
