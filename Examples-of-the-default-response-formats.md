@@ -19,9 +19,9 @@ end
 
 Note: To learn how to generate this responses in your Controller have a look at [[http://fabrik42.github.com/acts_as_api/]] to get started.
 
-## JSON Responses
-
 _Line breaks in responses are added for better readability_
+
+## JSON Responses
 
 ### Index, e.g. `/users.json`
 
@@ -59,7 +59,21 @@ _Line breaks in responses are added for better readability_
 
 ## JSON-P Responses
 
-_Line breaks in responses are added for better readability_
+JSON-P Responses are disabled by default, but can easily be enabled by using the optional config block when activating a model to act as api:
+
+```ruby
+class User < ActiveRecord::Base
+
+  acts_as_api do |config|
+    config.allow_jsonp_callback = true
+  end
+
+end
+```
+
+Now when a `param[:callback]` is given, the JSON response will be automatically wrapped into a JavaScript function call named after the param.
+
+Additionally, by default the HTTP status of the response will be passed as the second argument to the JavaScript function.
 
 ### Index, e.g. `/users.json?callback=mycallback`
 
@@ -109,7 +123,7 @@ mycallback({"user":{"last_name":"Skywalker","first_name":"Luke"}}, 200)
     <last-name>Leia</last-name>
   </user>
 </users>
-``
+```
 
 ### Show, e.g. `/user/1.xml`
 
