@@ -2,7 +2,7 @@
 
 acts_as_api provides support for xml, json and json-p by out of the box. 
 
-Given we have a defined the following api template for a model called +User+:
+Given we have a defined the following api template for a model called `User`:
 
 ```ruby
 class User < ActiveRecord::Base
@@ -23,7 +23,7 @@ Note: To learn how to generate this responses in your Controller have a look at 
 
 _Line breaks in responses are added for better readability_
 
-Index, e.g. +/users.json+
+Index, e.g. `/users.json`
 
 ```js
 {
@@ -44,7 +44,7 @@ Index, e.g. +/users.json+
 }
 ```
 
-Show, e.g. +/user/1.json+
+Show, e.g. `/user/1.json`
 
 ```js
 {
@@ -60,7 +60,7 @@ Show, e.g. +/user/1.json+
 
 _Line breaks in responses are added for better readability_
 
-Index, e.g. +/users.json?callback=mycallback+
+Index, e.g. `/users.json?callback=mycallback`
 
 ```js
 mycallback({
@@ -82,7 +82,7 @@ mycallback({
 200)
 ```
 
-Show, e.g. +/user/1.json?callback=mycallback+
+Show, e.g. `/user/1.json?callback=mycallback`
 
 ```js
 mycallback({"user":{"last_name":"Skywalker","first_name":"Luke"}}, 200)
@@ -90,7 +90,7 @@ mycallback({"user":{"last_name":"Skywalker","first_name":"Luke"}}, 200)
 
 ## XML Responses
 
-Index, e.g. +/users.xml+
+Index, e.g. `/users.xml`
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -110,7 +110,7 @@ Index, e.g. +/users.xml+
 </users>
 ``
 
-Show, e.g. +/user/1.xml+
+Show, e.g. `/user/1.xml`
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
