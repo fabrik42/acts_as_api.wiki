@@ -4,6 +4,10 @@
 
 [An introduction to acts_as_api](http://fabrik42.github.com/acts_as_api/)
 
+## Response formats
+
+[[Examples of the default response formats]]
+
 ## Advanced examples for API templates
 
 [[Including a child association]]
