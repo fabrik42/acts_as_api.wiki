@@ -5,7 +5,7 @@
 To enable JSON responses like this (which adds a single root node to every model rendered in the collection):
 
 ```js
-{ users: [ { user: { name: "tina" } },  { user: { name: "tina" } } ] }
+{ users: [ { user: { name: "Luke" } },  { user: { name: "Leia" } } ] }
 ```
 
 Just add this statement somewhere in your initializers folder, e.g. in `config/initializers/acts_as_api.rb`
@@ -23,13 +23,13 @@ While rails wraps a every item in a collection of models in a root node by defau
 ### Rails 3 default
 
 ```js
-{ users: [ { user: { name: "tina" } },  { user: { name: "tina" } } ] }
+{ users: [ { user: { name: "Luke" } },  { user: { name: "Leia" } } ] }
 ```
 
 ### acts_as_api default
 
 ```js
-{ users: [ { name: "tina" }, { name: "tina" } ] }
+{ users: [ { name: "Luke" }, { name: "Leia" } ] }
 ```
 
 ### Why?
