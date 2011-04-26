@@ -32,6 +32,8 @@ While rails wraps a every item in a collection of models in a root node by defau
 { users: [ { name: "tina" }, { name: "tina" } ] }
 ```
 
+### Why?
+
 I've chosen another default response format, as the Rails 3 default response format is imho inconsistent, when it comes to render sub resources/associations.
 
 Because Rails 3 doesn't do include the root node for collections of included associations, e.g. 
@@ -69,3 +71,5 @@ Because Rails 3 doesn't do include the root node for collections of included ass
     ...
 ]
 ```
+
+The items of the `tasks` sub-collection don't have a wrapping root node each, but the users have.
