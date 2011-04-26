@@ -28,11 +28,13 @@ While rails wraps a every item in a collection of models in a root node by defau
 
 ### acts_as_api default
 
+```js
 { users: [ { name: "tina" }, { name: "tina" } ] }
+```
 
-I've chosen another default response format, as the Rails 3 default response format is imho not consistent, when it comes to render sub resources/associations.
+I've chosen another default response format, as the Rails 3 default response format is imho inconsistent, when it comes to render sub resources/associations.
 
-Because Rails 3 doesn't do this for included associations, e.g. 
+Because Rails 3 doesn't do include the root node for collections of included associations, e.g. 
 
 ```js
 [
