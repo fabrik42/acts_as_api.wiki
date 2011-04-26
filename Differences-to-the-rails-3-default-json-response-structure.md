@@ -41,36 +41,36 @@ Because Rails 3 doesn't do include the root node for collections of included ass
 ```js
 [
     {
-        "user": {
-            "created_at": "2011-04-26T08: 43: 10Z",
-            "updated_at": "2011-04-26T08: 43: 10Z",
-            "id": 1,
-            "tasks": [
+        user: {
+            created_at: "2011-04-26T08: 43: 10Z",
+            updated_at: "2011-04-26T08: 43: 10Z",
+            id: 1,
+            tasks: [
                 {
-                    "created_at": "2011-04-26T08: 44: 22Z",
-                    "completed": false,
-                    "updated_at": "2011-04-26T08: 44: 22Z",
-                    "id": 2,
-                    "user_id": 1,
-                    "description": "Be a Jedi"
+                    created_at: "2011-04-26T08: 44: 22Z",
+                    completed: false,
+                    updated_at: "2011-04-26T08: 44: 22Z",
+                    id: 2,
+                    user_id: 1,
+                    description: "Be a Jedi"
                 },
                 {
-                    "created_at": "2011-04-26T08: 44: 30Z",
-                    "completed": false,
-                    "updated_at": "2011-04-26T08: 44: 30Z",
-                    "id": 3,
-                    "user_id": 1,
-                    "description": "Destroy Deathstar"
+                    created_at: "2011-04-26T08: 44: 30Z",
+                    completed: false,
+                    updated_at: "2011-04-26T08: 44: 30Z",
+                    id: 3,
+                    user_id: 1,
+                    description: "Destroy Deathstar"
                 }
                 ...
             ],
-            "last_name": "Skywalker",
-            "first_name": "Luke"
+            last_name: "Skywalker",
+            first_name: "Luke"
         }
     },
     ...
 ]
 ```
 
-The items of the `tasks` sub-collection don't have a wrapping root node each, but the `users have.
+The items of the `tasks` sub-collection don't have a wrapping root node each, but the `users` have.
 I don't like this as I find it a little bit confusing so I decided to leave out all root nodes within a collection. :)
