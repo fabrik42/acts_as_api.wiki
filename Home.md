@@ -8,6 +8,8 @@
 
 [[Examples of the default response formats]]
 
+[[Differences to the Rails 3 default JSON response structure]]
+
 ## Advanced examples for API templates
 
 [[Including a child association]]
