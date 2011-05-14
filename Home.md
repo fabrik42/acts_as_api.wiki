@@ -30,7 +30,7 @@
 
 ## More Usage Examples
 
-[[Use Rails 3 Responders for minimal Controller code]]
+[[DRY Api Controllers using Rails 3 Responders]]
 
 ***
 
