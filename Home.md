@@ -4,11 +4,13 @@
 
 [An introduction to acts_as_api](http://fabrik42.github.com/acts_as_api/)
 
-## Response formats
+## API Responses
 
 [[Examples of the default response formats]]
 
 [[Differences to the Rails 3 default JSON response structure]]
+
+[[DRY API Controllers using Rails 3 Responders]]
 
 ## Advanced examples for API templates
 
@@ -27,10 +29,6 @@
 [[Conditional statements for adding a field to the api template]]
 
 [[Creating a completely different response structure]]
-
-## More Usage Examples
-
-[[DRY Api Controllers using Rails 3 Responders]]
 
 ***
 
