@@ -40,7 +40,7 @@ class User
 end
 
 # create a user
-user = User.new({ :first_name => 'Luke',      :last_name => 'Skywalker', :age => 25, :active => true  })
+user = User.new({ :first_name => 'Luke', :last_name => 'Skywalker', :age => 25, :active => true  })
 # get the user data based on the passed api template
 response = user.as_api_response(:name_only)
 # show it to the world
