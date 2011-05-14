@@ -10,7 +10,7 @@ This means you can reuse *all* examples on this wiki for MongoDB. :)
 
 ## Not working out of the box?
 
-It _should_ work out of the box, but sometimes there can be problems with the order of inclusion of the `mongoid` (must be loaded first) and the `acts_as_api` gem. #
+It _should_ work out of the box, but sometimes there can be problems with the order of inclusion of the `mongoid` gem (must be loaded first) and the `acts_as_api` gem. #
 
 In this case just add the following snippet, e.g. in a file in your `/config/initializers` folder of your Rails project:
 
