@@ -4,6 +4,8 @@
 
 [An introduction to acts_as_api](http://fabrik42.github.com/acts_as_api/)
 
+[[acts_as_api and Mongoid]]
+
 ## API Responses
 
 [[Examples of the default response formats]]
