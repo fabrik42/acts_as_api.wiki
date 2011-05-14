@@ -1,7 +1,5 @@
 # A pragmatic approach of API versioning
 
-
-
 In case you need to provide different versions of the API, this can be done easily using different API templates:
 
 ```ruby
