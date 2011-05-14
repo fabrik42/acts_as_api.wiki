@@ -28,6 +28,9 @@
 
 [[Creating a completely different response structure]]
 
+## More Usage Examples
+
+[[Use Rails 3 Responders for minimal Controller code]]
 
 ***
 
