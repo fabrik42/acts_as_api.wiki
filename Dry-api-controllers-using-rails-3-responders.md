@@ -28,3 +28,5 @@ class UsersController < ApiController
   end
 end
 ```
+
+Author: @johnreilly
