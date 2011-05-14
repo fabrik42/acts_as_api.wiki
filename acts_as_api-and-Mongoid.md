@@ -15,8 +15,9 @@ It _should_ work out of the box, but sometimes there can be problems with the or
 In this case just add the following snippet, e.g. in a file in your `/config/initializers` folder of your Rails project:
 
 ```ruby
+# Attach ourselves to Mongoid
 if defined?(Mongoid::Document)
-  Mongoid::Document.send :include, ActsAsApi::Mongoid
+  Mongoid::Document.send :include, ActsAsApi::Adapters::Mongoid
 end
 ```
 
