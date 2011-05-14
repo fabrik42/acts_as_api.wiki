@@ -32,7 +32,11 @@
 
 [[Creating a completely different response structure]]
 
+## More Tips and Tricks
+
 [[A pragmatic approach of API versioning]]
+
+[[Declaring API templates for any class! (no ORMs)]]
 
 ***
 
