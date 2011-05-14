@@ -29,4 +29,4 @@ class UsersController < ApiController
 end
 ```
 
-Author: @johnreilly
+Author: [johnreilly](https://github.com/johnreilly)
