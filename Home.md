@@ -32,6 +32,8 @@
 
 [[Creating a completely different response structure]]
 
+[[A pragmatic approach of API versioning]]
+
 ***
 
 ### In case you're using a deprecated version of acts_as_api (> 0.3.0)
