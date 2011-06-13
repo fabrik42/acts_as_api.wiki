@@ -34,7 +34,7 @@
 
 ## More Tips and Tricks
 
-[Model callbacks for acts_as_api][Model-callbacks-for-acts-as-api]
+[[Model callbacks (including an example for caching api responses)]]
 
 [[A pragmatic approach of API versioning]]
 
