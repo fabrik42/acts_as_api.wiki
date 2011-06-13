@@ -34,7 +34,7 @@
 
 ## More Tips and Tricks
 
-[[Model callbacks with as_api_response]]
+[[Model callbacks for acts_as_api]]
 
 [[A pragmatic approach of API versioning]]
 
