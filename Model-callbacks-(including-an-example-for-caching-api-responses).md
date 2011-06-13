@@ -1,4 +1,4 @@
-# Model callbacks with api responses
+# Using model callbacks
 
 There are three optional callbacks that occur `before`, `after` and `around` the `as_api_response` call.
 
