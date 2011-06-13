@@ -34,6 +34,8 @@
 
 ## More Tips and Tricks
 
+[[Model callbacks with as_api_response]]
+
 [[A pragmatic approach of API versioning]]
 
 [[Declaring API templates for any class! (no ORMs)]]
