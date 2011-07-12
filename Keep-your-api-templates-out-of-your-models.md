@@ -4,7 +4,7 @@ Especially if you have multiple API templates or models with many fields, it's a
 
 First create a directory `/app/representations/api_v1`. This is were we will keep our API templates.
 
-Now add the following line in your application configuration in the `/config/application.rb`file:
+Now add the following line in your application configuration in the `/config/application.rb` file:
 
 ```ruby
 config.autoload_paths += %W(#{config.root}/app/representations)
