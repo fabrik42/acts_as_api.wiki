@@ -34,6 +34,8 @@
 
 ## More Tips and Tricks
 
+[[Keep your API templates out of your models]]
+
 [[Model callbacks (including an example for caching api responses)]]
 
 [[A pragmatic approach of API versioning]]
