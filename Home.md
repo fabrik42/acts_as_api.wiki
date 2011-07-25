@@ -42,6 +42,8 @@
 
 [[Declaring API templates for any class! (no ORMs)]]
 
+[[Support custom response formats (example for MessagePack)]]
+
 ***
 
 ### In case you're using a deprecated version of acts_as_api (> 0.3.0)
