@@ -25,7 +25,7 @@ Finally, because MessagePack doesn't come with the ability to serialize a `TimeW
 module ActiveSupport
   class TimeWithZone
    def to_msgpack(out='')
-     self.as_json.to_msgpack
+     self.to_s.to_msgpack(out)
    end
   end
 end
