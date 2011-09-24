@@ -18,12 +18,12 @@ end
 
 Will return something like:
 
-```
+```javascript
 {
   "users": {
     // user data
   },
-  page: 1,
-  total: 1325
+  "page": 1,
+  "total": 1325
 }
 ```
