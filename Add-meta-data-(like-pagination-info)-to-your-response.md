@@ -5,6 +5,7 @@ Sometimes you will need to add information to the data of your response that don
 `acts_as_api` makes it easy to add meta data to your response by passing a `:meta` option to the `render_for_api` method in the controller.
 
 Example:
+
 ```ruby
 def index
   meta_data = { :page => params[:page], :total => User.count }
@@ -16,6 +17,7 @@ end
 ```
 
 Will return something like:
+
 ```
 {
   "users": {
