@@ -14,6 +14,8 @@
 
 [[DRY API Controllers using Rails 3 Responders]]
 
+[[Add meta data (like pagination info) to your response]]
+
 ## Advanced examples for API templates
 
 [[Including a child association]]
