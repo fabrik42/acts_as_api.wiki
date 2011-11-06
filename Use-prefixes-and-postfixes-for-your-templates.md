@@ -5,7 +5,7 @@ To maintain a clean and meaningful naming of your templates it makes sense to wo
 A good example for such a naming collection would be:
 
 ```
-  "#{api_version}_#{template_name}_#{privacy}"
+"#{api_version}_#{template_name}_#{privacy}"
 ```
 
 A very simplistic example how to do this can be found here: [A pragmatic approach of API versioning](https://github.com/fabrik42/acts_as_api/wiki/A-pragmatic-approach-of-api-versioning). In this case you just use a helper to manipulate the template name passed to the `render_for_api` method.
