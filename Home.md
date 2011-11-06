@@ -16,6 +16,8 @@
 
 [[Add meta data (like pagination info) to your response]]
 
+[[Use prefixed and/or postfixed templates]]
+
 ## Advanced examples for API templates
 
 [[Including a child association]]
