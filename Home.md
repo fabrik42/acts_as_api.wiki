@@ -16,8 +16,6 @@
 
 [[Add meta data (like pagination info) to your response]]
 
-[[Use prefixes and postfixes for your templates]]
-
 ## Advanced examples for API templates
 
 [[Including a child association]]
@@ -43,6 +41,8 @@
 [[Model callbacks (including an example for caching api responses)]]
 
 [[A pragmatic approach of API versioning]]
+
+[[Use prefixes and postfixes for your templates]]
 
 [[Declaring API templates for any class! (no ORMs)]]
 
