@@ -8,7 +8,9 @@ A good example for such a naming collection would be:
 "#{api_version}_#{template_name}_#{privacy}"
 ```
 
-A very simplistic example how to do this can be found here: [A pragmatic approach of API versioning](https://github.com/fabrik42/acts_as_api/wiki/A-pragmatic-approach-of-api-versioning). In this case you just use a helper to manipulate the template name passed to the `render_for_api` method.
+A very simplistic example how to do this can be found here: [A pragmatic approach of API versioning](https://github.com/fabrik42/acts_as_api/wiki/A-pragmatic-approach-of-api-versioning). 
+
+In this case you just use a helper to manipulate the template name passed to the `render_for_api` method.
 
 But `acts_as_api` also supports passing a `Hash` to the `render_for_api` method that supports the following:
 
@@ -25,6 +27,8 @@ This means both of this calls are equivalent:
 ```ruby
 format.json   { render_for_api "v1_friends_public", :json  => @user }
 ```
+
+is the same as:
 
 ```ruby
 template = { :prefix => "v1", :template => "friends", :postfix => "public" }
