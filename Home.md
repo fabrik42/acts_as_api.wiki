@@ -16,7 +16,7 @@
 
 [[Add meta data (like pagination info) to your response]]
 
-[[Use prefixed and/or postfixed templates]]
+[[Use prefixes and postfixes for your templates]]
 
 ## Advanced examples for API templates
 
