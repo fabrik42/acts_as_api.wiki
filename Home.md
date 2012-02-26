@@ -48,6 +48,10 @@
 
 [[Support custom response formats (example for MessagePack)]]
 
+## Known Problems
+
+[["Invalid byte sequence US-ASCII" when installing acts_as_api]]
+
 ***
 
 ### In case you're using a deprecated version of acts_as_api (> 0.3.0)
