@@ -50,7 +50,7 @@
 
 ## Known Problems
 
-[["Invalid byte sequence US-ASCII" when installing acts_as_api]]
+[[Invalid byte sequence us ascii when installing acts as api]]
 
 ***
 
