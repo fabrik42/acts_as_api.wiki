@@ -48,6 +48,8 @@
 
 [[Support custom response formats (example for MessagePack)]]
 
+[[Using acts_as_api with Rails 5 API-only version]]
+
 ## Known Problems
 
 [[Invalid byte sequence us ascii when installing acts as api]]
