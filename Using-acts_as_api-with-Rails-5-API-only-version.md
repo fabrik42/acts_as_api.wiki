@@ -6,7 +6,9 @@ When you try to use the render helpers of acts_as_api within the controller, lik
 NoMethodError (undefined method `render_for_api' for #<UsersController:0x007fecd4286fe0>
 ```
 
-This is because the helper methods for rendering API responses rely on the ActionController::Base class being loaded. One solution is to include the helper methods in the controller manually. Just add this line to the top of your `ApplicationController`:
+This is because the helper methods for rendering API responses rely on the ActionController::Base class being loaded. 
+
+The suggested solution is to manually include the helper methods in the specific controller or to include it in `ApplicationController` if you need it in multiple controllers.
 
 ```ruby
 include ActsAsApi::Rendering
