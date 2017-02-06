@@ -13,3 +13,5 @@ include ActsAsApi::Rendering
 ```
 
 And you should be able to use the helper methods again.
+
+More information can be found in [this ticket](https://github.com/fabrik42/acts_as_api/issues/104)
