@@ -1,5 +1,3 @@
-# Using acts_as_api with Rails 5 API only version
-
 When using Rails 5 in the API-only version, your application controller will inherit from `ActionController::API` instead of the usual `ActionController::Base`.
 
 When you try to use the render helpers of acts_as_api within the controller, like `render_for_api`, you might face an error like this:
